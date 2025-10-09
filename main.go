@@ -1,5 +1,5 @@
 
-https://leetcode.com/problems/avoid-flood-in-the-city/?envType=daily-question&envId=2025-10-07
+// https://leetcode.com/problems/avoid-flood-in-the-city/?envType=daily-question&envId=2025-10-07
 
 package main
 
